@@ -34,6 +34,29 @@ These areas are a product direction, not a list of available services. Each
 capability needs its own evidence and applicable authorization before a public
 claim can describe it as operating.
 
+### Integrated product direction — 2026-11-26
+
+FoodAmmo is a foundational public product served by the Arcanada ecosystem. Its
+intended user experience combines a complete multilingual website, an editorial
+blog, a shared-account personal cabinet, community participation, cited
+knowledge and scientific reference material, and accountable coordination of
+needs and provider capabilities. The product grows through independently useful
+releases rather than a single all-system cutover.
+
+Auth retains identity and account security; Support and the verified social-
+service owner retain community/moderation; Wiki and native Knowledge Contract
+owners retain their data and admission; Scrutator remains derived retrieval;
+Muneral owns work state; Publisher owns governed external distribution. FoodAmmo
+owns its product experience and domain records. Each integration states its
+source, owner and planned/implemented/verified/authorized evidence separately.
+
+Product acceptance follows one useful journey: a visitor discovers the project
+and reads a cited item; a member signs in, contributes or follows an owned
+submission, and receives an accurate review outcome. The accepted result names
+the served revision, responsible handling owner and remaining capability limits.
+This descriptive goal does not assert that the full journey is already
+operating.
+
 ## Initial objectives and acceptance evidence
 
 | Objective | Evidence required before claiming the result |

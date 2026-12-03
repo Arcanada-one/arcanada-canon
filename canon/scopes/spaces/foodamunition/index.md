@@ -47,6 +47,15 @@ analysis. Shared work does not merge their missions or create a new business
 project. Current membership and repository locations remain defined by the
 existing workspace registry; this candidate does not alter them.
 
+The space coordinates FoodAmmo as its primary public product and connects its
+delivery to shared Auth, community/moderation, Wiki and scientific-reference
+services, native Knowledge Contract owners, Scrutator, Publisher, Muneral and
+Cubrim. These remain distinct owner systems. Each participating project
+identifies a concrete contribution and a source-bound dependency in the native
+tracker. Initiative 10 remains a separate project; reuse of its research retains
+provenance and permissions. A source description or dependency graph does not
+establish runtime standing or activation.
+
 ## Responsibility and iteration
 
 Product and research work defines the goal, proposed change and evidence needed.
