@@ -17,7 +17,7 @@ Licensed under [MIT](LICENSE). Contributions follow the branch-and-PR flow in *S
 1. Read [adoption boundaries](governance/adoption/README.md) and the current AUP decisions linked there.
 2. Read the [source index](docs/specifications/canon-arcana/INDEX.md), starting with its [conflicts](docs/specifications/canon-arcana/OPEN-QUESTIONS.md).
 3. Use the workspace integration plan (private repository) and its per-epic decomposition. Those files specify proposed work; Muneral remains work-item authority.
-4. Author new changes in a fresh branch from `origin/main`, preserve input digests, obtain independent review and merge through a PR as `Arcanada <dev@veritasarcana.ai>`.
+4. Author new changes in a fresh branch from `origin/main`, preserve input digests, obtain independent review and merge through a PR as `Arcanada`.
 
 ## Repository classes
 
