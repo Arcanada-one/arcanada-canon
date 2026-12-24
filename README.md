@@ -16,7 +16,7 @@ Licensed under [MIT](LICENSE). Contributions follow the branch-and-PR flow in *S
 
 1. Read [adoption boundaries](governance/adoption/README.md) and the current AUP decisions linked there.
 2. Read the [source index](docs/specifications/canon-arcana/INDEX.md), starting with its [conflicts](docs/specifications/canon-arcana/OPEN-QUESTIONS.md).
-3. Use the [workspace integration plan](https://github.com/Arcanada-one/arcanada-workspace/blob/main/documentation/source-specifications/canon-arcana/INTEGRATION-PLAN.md) and its per-epic decomposition. Those files specify proposed work; Muneral remains work-item authority.
+3. Use the workspace integration plan (private repository) and its per-epic decomposition. Those files specify proposed work; Muneral remains work-item authority.
 4. Author new changes in a fresh branch from `origin/main`, preserve input digests, obtain independent review and merge through a PR as `Arcanada <dev@veritasarcana.ai>`.
 
 ## Repository classes
@@ -64,3 +64,9 @@ and the [offline decision boundary](docs/reference/decision-policies.md).
 - [Collective 2.0: shared agent mailbox](canon/scopes/projects/collective/index.md) — coordination plane; descriptive draft plus [interaction rules](canon/scopes/projects/collective/interaction.md); no runtime authority.
 - [Knowledge Contract Arcana (Contract Place)](canon/scopes/projects/contract-place/index.md) — open knowledge, closed backend; descriptive draft with purpose and openness and attribution policy; no runtime authority.
 - [Food&Ammo: essential supply chains and logistics](canon/scopes/projects/foodamunition/index.md) — in development; descriptive project candidate and [space goals](canon/scopes/spaces/foodamunition/index.md); no runtime authority.
+
+## About
+
+Canon Arcana is a project of the Laboratory of Autonomous Systems and Technologies (LAST), Arcanada: <https://arcanada.ai/en/>. Contact: mail@arcanada.ai.
+
+Project page: <https://arcanada.ai/en/ecosystem/canon-arcana>.
